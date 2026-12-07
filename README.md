@@ -13,7 +13,7 @@ The tunnel's public URL is printed when the server starts.
 
 ```sh
 make install
-USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN venv/bin/uvicorn pyngrokexamplefastapi.server:create_app --factory
+USE_NGROK=True NGROK_AUTHTOKEN=$NGROK_AUTHTOKEN .venv/bin/uvicorn pyngrokexamplefastapi.server:create_app --factory
 ```
 
 To run the tests, use `make test`. Tests that open a tunnel are skipped if `NGROK_AUTHTOKEN` isn't set.
